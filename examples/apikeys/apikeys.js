@@ -8,6 +8,7 @@ var sg = require('sendgrid').SendGrid(process.env.SENDGRID_API_KEY)
 var request = sg.emptyRequest()
 request.body = {
   "name": "My API Key", 
+  "sample": "data", 
   "scopes": [
     "mail.send", 
     "alerts.create", 
@@ -28,6 +29,8 @@ sg.API(request, function (response) {
 
 
 var request = sg.emptyRequest()
+request.queryParams["limit"] = '1'
+ 
 request.method = 'GET'
 request.path = '/v3/api_keys'
 sg.API(request, function (response) {
