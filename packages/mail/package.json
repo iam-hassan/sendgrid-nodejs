@@ -1,6 +1,6 @@
 {
   "name": "@sendgrid/mail",
-  "description": "Official SendGrid NodeJS mail library",
+  "description": "SendGrid NodeJS mail service",
   "version": "6.0.0",
   "author": "SendGrid <dx@sendgrid.com> (sendgrid.com)",
   "contributors": [
@@ -23,7 +23,8 @@
     "node": ">= 6.0.0"
   },
   "dependencies": {
-    "@sendgrid/client": "^6.0.0"
+    "@sendgrid/client": "^6.0.0",
+    "@sendgrid/mail-helpers": "^6.0.0"
   },
   "tags": [
     "http",
